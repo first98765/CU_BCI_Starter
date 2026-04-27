@@ -1,0 +1,24 @@
+Removed Member From Class: ClassName=BCI_Starter_Sheet2 Member=U2
+Added Component: Designator=C13(CAPC1005X55N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/CC0402KRX7R7BB103/Yageo/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "CC0402KRX7R7BB103"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SMD-2 Yageo"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/CC0402KRX7R7BB103/Yageo/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0.01uF"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=C13-1
+Added Pin To Net: NetName=NetC13_2 Pin=C13-2
+Added Member To Class: ClassName=BCI_Starter Member=Component C3 100uF
+Added Member To Class: ClassName=BCI_Starter Member=Component C5 10uF
+Added Member To Class: ClassName=BCI_Starter Member=Component C6 CKCL44X7R1H102M085AA
+Added Member To Class: ClassName=BCI_Starter Member=Component C8 2.2uF
+Added Member To Class: ClassName=BCI_Starter Member=Component C9 10uF
+Added Member To Class: ClassName=BCI_Starter Member=Component C10 2.2uF
+Added Member To Class: ClassName=BCI_Starter Member=Component C12 2.2uF
+Added Member To Class: ClassName=BCI_Starter Member=Component C13 0.01uF
+Added Member To Class: ClassName=BCI_Starter Member=Component C14 CKCL44X7R1H102M085AA
+Added Member To Class: ClassName=BCI_Starter Member=Component C16 0.1uF
+Added Member To Class: ClassName=BCI_Starter Member=Component C18 0.1uF
+Added Member To Class: ClassName=BCI_Starter Member=Component U1 LM2664M6
+Added Member To Class: ClassName=BCI_Starter Member=Component U2 TPS72325DBVR
+Added Member To Class: ClassName=BCI_Starter_Sheet2 Member=Component U3 ADS1299-6PAGR

@@ -1,0 +1,33 @@
+Change Component Description : Designator=PS1 Old Description=High PSRR 150mA LDO, Vin 16V Max5 SOT-23 T/R New Description=High PSRR 150mA LDO, Vin 16V Max5 SOT-23 T/R | Microchip Technology Inc. MCP1754T-3302E/OT
+Change Component Description : Designator=RN1 Old Description=Resistor,Thick Film,Networks & Arrays,2.2K Ohm,1%,8 Pin New Description=Resistor,Thick Film,Networks & Arrays,2.2K Ohm,1%,8 Pin | Bourns CAY16-2201F4LF
+Change Component Description : Designator=RN2 Old Description=Resistor,Thick Film,Networks & Arrays,2.2K Ohm,1%,8 Pin New Description=Resistor,Thick Film,Networks & Arrays,2.2K Ohm,1%,8 Pin | Bourns CAY16-2201F4LF
+Change Component Description : Designator=RN3 Old Description=Resistor,Thick Film,Networks & Arrays,2.2K Ohm,1%,8 Pin New Description=Resistor,Thick Film,Networks & Arrays,2.2K Ohm,1%,8 Pin | Bourns CAY16-2201F4LF
+Change Component Description : Designator=RN4 Old Description=Resistor,Thick Film,Networks & Arrays,2.2K Ohm,1%,8 Pin New Description=Resistor,Thick Film,Networks & Arrays,2.2K Ohm,1%,8 Pin | Bourns CAY16-2201F4LF
+Change Component Description : Designator=RN5 Old Description=Resistor,Thick Film,Networks & Arrays,2.2K Ohm,1%,8 Pin New Description=Resistor,Thick Film,Networks & Arrays,2.2K Ohm,1%,8 Pin | Bourns CAY16-2201F4LF
+Added Component: Designator=U?(MODULE_DEVKIT_V1_ESP32-WROOM-32)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/DEVKIT%20V1%20ESP32-WROOM-32/Espressif+Systems/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Espressif Systems"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "DEVKIT V1 ESP32-WROOM-32"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "Package"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/DEVKIT%20V1%20ESP32-WROOM-32/Espressif+Systems/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetC35_5 Pin=U3-18
+Added Pin To Net: NetName=NetP1_3 Pin=U3-34
+Added Pin To Net: NetName=MISO Pin=U3-43
+Added Pin To Net: NetName=DVDD Pin=U?-1
+Added Pin To Net: NetName=NetU3_40 Pin=U?-12
+Added Pin To Net: NetName=NetU3_39 Pin=U?-23
+Added Pin To Net: NetName=NetU3_47 Pin=U?-26
+Added Pin To Net: NetName=NetU3_36 Pin=U?-27
+Added Pin To Net: NetName=MISO Pin=U?-31
+Added Pin To Net: NetName=NetP1_3 Pin=U?-37
+Added Pin To Net: NetName=GND Pin=U?-38
+Added Pin To Net: NetName=CS2 Pin=P1-2
+Added Pin To Net: NetName=CS2 Pin=U?-29
+Added Net: Name=CS2
+Added Pin To Net: NetName=NetU3_37 Pin=U3-37
+Added Net: Name=NetU3_37
+Added Pin To Net: NetName=SCLK2 Pin=P1-5
+Added Pin To Net: NetName=SCLK2 Pin=U?-30
+Added Net: Name=SCLK2
+Added Member To Class: ClassName=BCI_Starter_Sheet2 Member=Component U? DEVKIT_V1_ESP32-WROOM-32
