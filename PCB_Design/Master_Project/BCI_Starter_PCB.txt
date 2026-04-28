@@ -1,0 +1,12 @@
+Board Information Report
+Filename     : C:\Users\first\OneDrive\?????????\BCI_Master - 20062025 - Copy\Master_Project\BCI_Starter_PCB.PcbDoc
+Date         : 6/22/2025
+Time         : 3:00:08 AM
+Time Elapsed : 00:00:00
+
+Routing Information
+    Routing completion, 92.70%
+    Connections, 233
+    Connections routed, 216
+    Connections remaining, 17
+count : 4
